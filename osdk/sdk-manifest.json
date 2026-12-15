@@ -1,0 +1,86 @@
+{
+  "ontologyRid": "ri.ontology.main.ontology.cloud-itonami-app-itonami-cloud-itonami-isco-723-v1",
+  "ontologyApiName": "cloudItonamiAppItonamiCloudItonamiIsco7233",
+  "ontologySha256": "8c3c3be2496e22b9b181d6c78caf0e2ffd12c750ae63bb94c7772d6fda0196e7",
+  "ontologyMetadataSha256": "48bcb30641040edd0e51b190484e9d002858c8074f46c92c16e5e9033398c590",
+  "sdkTreeSha256": "3c7b299956e434a7c58b27f46af90f5308dd9fcfc243015914193dcc838ca907",
+  "fileCount": 19,
+  "files": [
+    {
+      "path": "sdk/OntologyMetadata.ts",
+      "sha256": "38752f1c54d1518305bb86163d92c8c00e2fc8a84226fce5f78450e07ceafa27"
+    },
+    {
+      "path": "sdk/index.ts",
+      "sha256": "b231a6dde73d36cd8417f634f7fcbea172a48a35c6370e31f5bcaa518cd1b775"
+    },
+    {
+      "path": "sdk/ontology/actions.ts",
+      "sha256": "259796fb6be97c8040888d853fd5d2bd7a5f160e7b885bf8b2107c7f68c7412b"
+    },
+    {
+      "path": "sdk/ontology/actions/approveHydraulicPressureWork.ts",
+      "sha256": "2109e788066efed15fa066f8c63fc00cbbbcf8d914b88f23fa69b6bf7fd97925"
+    },
+    {
+      "path": "sdk/ontology/actions/approveLiftOperation.ts",
+      "sha256": "1ed5ebf18bca1b0918a24e81664815d7e1092626599aa5f4a1f39e0385dd7a73"
+    },
+    {
+      "path": "sdk/ontology/actions/executeRepairOperation.ts",
+      "sha256": "934dcc82c39606c733e5dd4f62091d3ca26fd4e2bfe218881903778902c56592"
+    },
+    {
+      "path": "sdk/ontology/actions/registerApprovedPart.ts",
+      "sha256": "8ecb564aa7465c44b752f8b7c08c0c52da97aad15a11a6aa7c71e2cd95ea8085"
+    },
+    {
+      "path": "sdk/ontology/actions/sealAuditLedgerEntry.ts",
+      "sha256": "f951b94d727663d5ccde3eae285196f276b0ba03d3ed373a0f2e1d2286c758ef"
+    },
+    {
+      "path": "sdk/ontology/agents.ts",
+      "sha256": "8e609bb71c20b858c77f0e9f90bb1319db8477b13f9f965f1a1e18524bf50881"
+    },
+    {
+      "path": "sdk/ontology/interfaces.ts",
+      "sha256": "880015bae18831f601d8d4b2bac91a534e2cc2b1b79c6e75658dbf90cf86e3b5"
+    },
+    {
+      "path": "sdk/ontology/interfaces/DomainGovernedArtifact.ts",
+      "sha256": "86623871f9e3f8c6fdc04c9680414f533a263101153a9af7e8045b4b7a3dfaf3"
+    },
+    {
+      "path": "sdk/ontology/objects.ts",
+      "sha256": "ca18bc00f341b4dc13a779f4ea2b685eb20fbad33ec6d35f643689b572ff589a"
+    },
+    {
+      "path": "sdk/ontology/objects/ApprovedPartRegistry.ts",
+      "sha256": "7f2c9ab4dfb5c4335626993252ad3504c2a547884608bd9735394e82af72daf0"
+    },
+    {
+      "path": "sdk/ontology/objects/GovernanceAuditLedger.ts",
+      "sha256": "362fd7060cafd39cdf83fc8c3ba5f4ff3de37556e1e84a6c0992a7fe6a017466"
+    },
+    {
+      "path": "sdk/ontology/objects/MachineryRepairGovernor.ts",
+      "sha256": "668bb6b2a4d589c586f56854e058654e3c5b41e0028cdd69ef20a5ab10c46907"
+    },
+    {
+      "path": "sdk/ontology/objects/RepairActor.ts",
+      "sha256": "66fc8b36d35ede0ec6cfd4a4217805014e35e7bbbe3c660cd31fe50340da9298"
+    },
+    {
+      "path": "sdk/ontology/objects/RepairAdvisor.ts",
+      "sha256": "2c6c27ed9e479c1dba032981e0a456302a84ebc162fe8c0657e2ce4f105607c2"
+    },
+    {
+      "path": "sdk/ontology/objects/RepairEquipment.ts",
+      "sha256": "ea1d456017f69415f79c9dd2bbc6bdc97be96a9118ba0aa19c120257e9d202df"
+    },
+    {
+      "path": "sdk/ontology/queries.ts",
+      "sha256": "8e609bb71c20b858c77f0e9f90bb1319db8477b13f9f965f1a1e18524bf50881"
+    }
+  ]
+}
