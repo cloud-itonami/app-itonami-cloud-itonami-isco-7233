@@ -1,7 +1,7 @@
 import type { PropertyDef as $PropertyDef } from '@osdk/client';
 import { $osdkMetadata } from '../../OntologyMetadata.js';
 import type { $ExpectedClientVersion } from '../../OntologyMetadata.js';
-import type { RepairEquipment } from './RepairEquipment.js';
+import type { Isco7233ConceptNode } from './Isco7233ConceptNode.js';
 import type {
   PropertyKeys as $PropertyKeys,
   ObjectTypeDefinition as $ObjectTypeDefinition,
@@ -15,26 +15,40 @@ import type {
   SingleLinkAccessor as $SingleLinkAccessor,
 } from '@osdk/client';
 
-export namespace ApprovedPartRegistry {
+export namespace Isco7233CrosswalkEdge {
   export type PropertyKeys =
+    | 'canonicalTargetId'
+    | 'conceptNodeId'
     | 'createdAt'
+    | 'crosswalkEdgeId'
     | 'egressPermitted'
-    | 'entityId'
     | 'executionMode'
     | 'governanceStatus'
-    | 'isAuthorized'
-    | 'partCategory'
-    | 'partIdentifier'
-    | 'registrationDate'
-    | 'supplyChainSource'
+    | 'mappingRelation'
+    | 'ontologyVerificationState'
+    | 'repositoryAnchorId'
+    | 'targetConceptCode'
+    | 'targetSchemeCode'
     | 'updatedAt'
     | 'validationDigest';
 
   export interface Links {
-    readonly equipmentRecord: $SingleLinkAccessor<RepairEquipment>;
+    readonly sourceConcept: $SingleLinkAccessor<Isco7233ConceptNode>;
   }
 
   export interface Props {
+    /**
+     *   property status: active
+     *
+     *   display name: 'CanonicalTargetId'
+     */
+    readonly canonicalTargetId: $PropType['string'] | undefined;
+    /**
+     *   property status: active
+     *
+     *   display name: 'ConceptNodeId'
+     */
+    readonly conceptNodeId: $PropType['string'] | undefined;
     /**
      *   property status: active
      *
@@ -44,15 +58,15 @@ export namespace ApprovedPartRegistry {
     /**
      *   property status: active
      *
-     *   display name: 'EgressPermitted'
+     *   display name: 'CrosswalkEdgeId'
      */
-    readonly egressPermitted: $PropType['boolean'] | undefined;
+    readonly crosswalkEdgeId: $PropType['string'];
     /**
      *   property status: active
      *
-     *   display name: 'EntityId'
+     *   display name: 'EgressPermitted'
      */
-    readonly entityId: $PropType['string'];
+    readonly egressPermitted: $PropType['boolean'] | undefined;
     /**
      *   property status: active
      *
@@ -68,33 +82,33 @@ export namespace ApprovedPartRegistry {
     /**
      *   property status: active
      *
-     *   display name: 'IsAuthorized'
+     *   display name: 'MappingRelation'
      */
-    readonly isAuthorized: $PropType['boolean'] | undefined;
+    readonly mappingRelation: $PropType['string'] | undefined;
     /**
      *   property status: active
      *
-     *   display name: 'PartCategory'
+     *   display name: 'OntologyVerificationState'
      */
-    readonly partCategory: $PropType['string'] | undefined;
+    readonly ontologyVerificationState: $PropType['string'] | undefined;
     /**
      *   property status: active
      *
-     *   display name: 'PartIdentifier'
+     *   display name: 'RepositoryAnchorId'
      */
-    readonly partIdentifier: $PropType['string'] | undefined;
+    readonly repositoryAnchorId: $PropType['string'] | undefined;
     /**
      *   property status: active
      *
-     *   display name: 'RegistrationDate'
+     *   display name: 'TargetConceptCode'
      */
-    readonly registrationDate: $PropType['timestamp'] | undefined;
+    readonly targetConceptCode: $PropType['string'] | undefined;
     /**
      *   property status: active
      *
-     *   display name: 'SupplyChainSource'
+     *   display name: 'TargetSchemeCode'
      */
-    readonly supplyChainSource: $PropType['string'] | undefined;
+    readonly targetSchemeCode: $PropType['string'] | undefined;
     /**
      *   property status: active
      *
@@ -110,35 +124,35 @@ export namespace ApprovedPartRegistry {
   }
   export type StrictProps = Props;
 
-  export interface ObjectSet extends $ObjectSet<ApprovedPartRegistry, ApprovedPartRegistry.ObjectSet> {}
+  export interface ObjectSet extends $ObjectSet<Isco7233CrosswalkEdge, Isco7233CrosswalkEdge.ObjectSet> {}
 
   export type OsdkInstance<
     OPTIONS extends never | '$rid' = never,
-    K extends keyof ApprovedPartRegistry.Props = keyof ApprovedPartRegistry.Props,
-  > = $Osdk.Instance<ApprovedPartRegistry, OPTIONS, K>;
+    K extends keyof Isco7233CrosswalkEdge.Props = keyof Isco7233CrosswalkEdge.Props,
+  > = $Osdk.Instance<Isco7233CrosswalkEdge, OPTIONS, K>;
 
   /** @deprecated use OsdkInstance */
   export type OsdkObject<
     OPTIONS extends never | '$rid' = never,
-    K extends keyof ApprovedPartRegistry.Props = keyof ApprovedPartRegistry.Props,
+    K extends keyof Isco7233CrosswalkEdge.Props = keyof Isco7233CrosswalkEdge.Props,
   > = OsdkInstance<OPTIONS, K>;
 }
 
-export interface ApprovedPartRegistry extends $ObjectTypeDefinition {
+export interface Isco7233CrosswalkEdge extends $ObjectTypeDefinition {
   osdkMetadata: typeof $osdkMetadata;
   type: 'object';
-  apiName: 'ApprovedPartRegistry';
-  primaryKeyApiName: 'entityId';
+  apiName: 'Isco7233CrosswalkEdge';
+  primaryKeyApiName: 'crosswalkEdgeId';
   primaryKeyType: 'string';
   __DefinitionMetadata?: {
-    objectSet: ApprovedPartRegistry.ObjectSet;
-    props: ApprovedPartRegistry.Props;
-    linksType: ApprovedPartRegistry.Links;
-    strictProps: ApprovedPartRegistry.StrictProps;
-    requiredProps: 'entityId';
-    apiName: 'ApprovedPartRegistry';
-    description: 'The canonical registry of authorized replacement parts for each equipment class, enforcing no-counterfeit policy.';
-    displayName: 'Approved Part Registry';
+    objectSet: Isco7233CrosswalkEdge.ObjectSet;
+    props: Isco7233CrosswalkEdge.Props;
+    linksType: Isco7233CrosswalkEdge.Links;
+    strictProps: Isco7233CrosswalkEdge.StrictProps;
+    requiredProps: 'crosswalkEdgeId';
+    apiName: 'Isco7233CrosswalkEdge';
+    description: 'Deterministic typed crosswalk link connecting ISCO-7233 concepts to external registries.';
+    displayName: 'ISCO-7233 Crosswalk Edge';
     icon: {
       type: 'blueprint';
       color: '#2D72D2';
@@ -146,18 +160,30 @@ export interface ApprovedPartRegistry extends $ObjectTypeDefinition {
     };
     implements: [];
     interfaceMap: {
-      DomainGovernedArtifact: {};
+      'gov.DomainGovernedArtifact': {};
     };
     inverseInterfaceMap: {
-      DomainGovernedArtifact: {};
+      'gov.DomainGovernedArtifact': {};
     };
     links: {
-      equipmentRecord: $ObjectMetadata.Link<RepairEquipment, false>;
+      sourceConcept: $ObjectMetadata.Link<Isco7233ConceptNode, false>;
     };
     pluralDisplayName: '';
-    primaryKeyApiName: 'entityId';
+    primaryKeyApiName: 'crosswalkEdgeId';
     primaryKeyType: 'string';
     properties: {
+      /**
+       *   property status: active
+       *
+       *   display name: 'CanonicalTargetId'
+       */
+      canonicalTargetId: $PropertyDef<'string', 'nullable', 'single'>;
+      /**
+       *   property status: active
+       *
+       *   display name: 'ConceptNodeId'
+       */
+      conceptNodeId: $PropertyDef<'string', 'nullable', 'single'>;
       /**
        *   property status: active
        *
@@ -167,15 +193,15 @@ export interface ApprovedPartRegistry extends $ObjectTypeDefinition {
       /**
        *   property status: active
        *
-       *   display name: 'EgressPermitted'
+       *   display name: 'CrosswalkEdgeId'
        */
-      egressPermitted: $PropertyDef<'boolean', 'nullable', 'single'>;
+      crosswalkEdgeId: $PropertyDef<'string', 'non-nullable', 'single'>;
       /**
        *   property status: active
        *
-       *   display name: 'EntityId'
+       *   display name: 'EgressPermitted'
        */
-      entityId: $PropertyDef<'string', 'non-nullable', 'single'>;
+      egressPermitted: $PropertyDef<'boolean', 'nullable', 'single'>;
       /**
        *   property status: active
        *
@@ -191,33 +217,33 @@ export interface ApprovedPartRegistry extends $ObjectTypeDefinition {
       /**
        *   property status: active
        *
-       *   display name: 'IsAuthorized'
+       *   display name: 'MappingRelation'
        */
-      isAuthorized: $PropertyDef<'boolean', 'nullable', 'single'>;
+      mappingRelation: $PropertyDef<'string', 'nullable', 'single'>;
       /**
        *   property status: active
        *
-       *   display name: 'PartCategory'
+       *   display name: 'OntologyVerificationState'
        */
-      partCategory: $PropertyDef<'string', 'nullable', 'single'>;
+      ontologyVerificationState: $PropertyDef<'string', 'nullable', 'single'>;
       /**
        *   property status: active
        *
-       *   display name: 'PartIdentifier'
+       *   display name: 'RepositoryAnchorId'
        */
-      partIdentifier: $PropertyDef<'string', 'nullable', 'single'>;
+      repositoryAnchorId: $PropertyDef<'string', 'nullable', 'single'>;
       /**
        *   property status: active
        *
-       *   display name: 'RegistrationDate'
+       *   display name: 'TargetConceptCode'
        */
-      registrationDate: $PropertyDef<'timestamp', 'nullable', 'single'>;
+      targetConceptCode: $PropertyDef<'string', 'nullable', 'single'>;
       /**
        *   property status: active
        *
-       *   display name: 'SupplyChainSource'
+       *   display name: 'TargetSchemeCode'
        */
-      supplyChainSource: $PropertyDef<'string', 'nullable', 'single'>;
+      targetSchemeCode: $PropertyDef<'string', 'nullable', 'single'>;
       /**
        *   property status: active
        *
@@ -231,21 +257,21 @@ export interface ApprovedPartRegistry extends $ObjectTypeDefinition {
        */
       validationDigest: $PropertyDef<'string', 'nullable', 'single'>;
     };
-    rid: 'ri.ApprovedPartRegistry';
+    rid: 'ri.Isco7233CrosswalkEdge';
     status: 'ACTIVE';
-    titleProperty: 'entityId';
+    titleProperty: 'crosswalkEdgeId';
     type: 'object';
     visibility: undefined;
   };
 }
 
-export const ApprovedPartRegistry = {
+export const Isco7233CrosswalkEdge = {
   type: 'object',
-  apiName: 'ApprovedPartRegistry',
+  apiName: 'Isco7233CrosswalkEdge',
   osdkMetadata: $osdkMetadata,
-  primaryKeyApiName: 'entityId',
+  primaryKeyApiName: 'crosswalkEdgeId',
   primaryKeyType: 'string',
   internalDoNotUseMetadata: {
-    rid: 'ri.ApprovedPartRegistry',
+    rid: 'ri.Isco7233CrosswalkEdge',
   },
-} satisfies ApprovedPartRegistry & { internalDoNotUseMetadata: { rid: string } } as ApprovedPartRegistry;
+} satisfies Isco7233CrosswalkEdge & { internalDoNotUseMetadata: { rid: string } } as Isco7233CrosswalkEdge;
